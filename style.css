@@ -91,3 +91,4 @@ body.has-bar{padding-bottom:76px}}
 .offer img{display:block;width:100%;height:auto}.offer div{padding:24px 28px 24px 0}
 .offer strong{display:block;font:750 28px/1.15 Title,sans-serif;margin-bottom:10px}.offer p{color:#cfd6e2;font-size:16px;margin-bottom:18px}.offer .btn{max-width:280px}
 @media(max-width:700px){.offer{grid-template-columns:minmax(0,1fr);gap:0}.offer div{padding:4px 20px 22px}.offer strong{font-size:23px}.offer .btn{max-width:none}}
+footer .contact{margin:0 0 16px;font-weight:600}
