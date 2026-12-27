@@ -9,8 +9,8 @@
     code: 'FAPRONO',
     whatsapp: 'https://whatsapp.com/channel/0029Vb8ndj9GufIrQJ6QW42e',
     bookmakers: {
-      // ⚠️ Lien de can2027 : à remplacer par le lien 1xBet dédié à ce site
-      '1xbet':  { nom: '1xBet',  url: 'https://reffpa.com/L?tag=d_6474886m_97c_&site=6474886&ad=97' },
+      // Lien 1xBet dédié à betting-promocode.info
+      '1xbet':  { nom: '1xBet',  url: 'https://reffpa.com/L?tag=d_6548262m_97c_&site=6548262&ad=97' },
       'melbet': { nom: 'Melbet', url: 'https://refpa3665.com/L?tag=d_6453433m_59775c_&site=6453433&ad=59775' },
       // 1Win est prêt mais n'est affiché sur aucune page (licences à vérifier)
       '1win':   { nom: '1Win',   url: 'https://lkdd.cc/543b26' }
