@@ -85,3 +85,9 @@ body.has-bar{padding-bottom:76px}}
 .date{font-size:15px;color:var(--soft);margin:16px 0 0}
 .glist{list-style:none;padding:0;margin:0}.glist li{border-bottom:1px solid var(--line);padding:14px 0}.glist a{font-weight:700;font-size:18px}.glist span{display:block;color:var(--soft);font-size:16px}
 .tbl.cmp th,.tbl.cmp td{padding-right:16px}
+/* Bannières 1xBet */
+.strip{display:block;margin:16px 0 8px}.strip img{display:block;width:100%;height:auto;border-radius:4px}
+.offer{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:36px;align-items:center;background:#000;color:#fff;text-decoration:none;border-radius:6px;overflow:hidden;margin:36px 0}
+.offer img{display:block;width:100%;height:auto}.offer div{padding:24px 28px 24px 0}
+.offer strong{display:block;font:750 28px/1.15 Title,sans-serif;margin-bottom:10px}.offer p{color:#cfd6e2;font-size:16px;margin-bottom:18px}.offer .btn{max-width:280px}
+@media(max-width:700px){.offer{grid-template-columns:minmax(0,1fr);gap:0}.offer div{padding:4px 20px 22px}.offer strong{font-size:23px}.offer .btn{max-width:none}}

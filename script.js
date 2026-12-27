@@ -15,10 +15,12 @@
       // 1Win est prêt mais n'est affiché sur aucune page (licences à vérifier)
       '1win':   { nom: '1Win',   url: 'https://lkdd.cc/543b26' }
     },
-    // Bannières images EN ANGLAIS : mets le nom des fichiers ici quand tu les as.
-    // Tant que c'est vide, une bannière texte s'affiche.
-    // Exemple : large: '1xbet-en-750x100.gif', mobile: '1xbet-en-300x250.gif'
-    bannieres: { large: '', mobile: '' }
+    // Bannières 1xBet : pour en changer, mets le nouveau nom de fichier ici
+    bannieres: {
+      hautOrdi:   '1xbet-app-1040x60.png',   // bande en haut, ordinateur
+      hautMobile: '1xbet-app-480x60.png',    // bande en haut, mobile
+      carre:      '1xbet-free-bet.jpg'       // grande bannière dans la page
+    }
   };
 
   /* ---------- 1. Google Tag Manager / Analytics ---------- */
@@ -40,15 +42,19 @@
   }
 
   /* ---------- 2. Blocs ajoutés automatiquement ---------- */
-  // Bannières : <div data-banner="nom-emplacement"></div>
+  // Bande en haut : <div data-strip="haut"></div>
+  document.querySelectorAll('[data-strip]').forEach(function (box) {
+    box.appendChild(element('<a class="strip" data-bk="1xbet" data-pos="banniere-' + box.getAttribute('data-strip') + '"><picture>' +
+      '<source media="(max-width:700px)" srcset="' + CONFIG.bannieres.hautMobile + '" width="960" height="120">' +
+      '<img src="' + CONFIG.bannieres.hautOrdi + '" width="2080" height="120" alt="1xBet: register on the app"></picture></a>'));
+  });
+
+  // Grande bannière : <div data-banner="nom-emplacement"></div>
   document.querySelectorAll('[data-banner]').forEach(function (box) {
-    var pos = 'banniere-' + box.getAttribute('data-banner');
-    var b = CONFIG.bannieres;
-    var img = (window.innerWidth <= 820 ? b.mobile : b.large) || b.large || b.mobile;
-    box.appendChild(element(img
-      ? '<a class="ban-img" data-bk="1xbet" data-pos="' + pos + '"><img src="' + img + '" alt="1xBet, promo code ' + CONFIG.code + '"></a>'
-      : '<a class="ban" data-bk="1xbet" data-pos="' + pos + '"><strong>1xBet: register with code ' + CONFIG.code +
-        '<em>18+. Terms apply. Play responsibly.</em></strong><span>Go to 1xBet</span></a>'));
+    box.appendChild(element('<a class="offer" data-bk="1xbet" data-pos="banniere-' + box.getAttribute('data-banner') + '">' +
+      '<img src="' + CONFIG.bannieres.carre + '" width="900" height="900" loading="lazy" alt="1xBet free bet offer">' +
+      '<div><strong>Register with code ' + CONFIG.code + '</strong><p>18+. The offer and its terms depend on your country. ' +
+      'Check them on 1xBet before you deposit.</p><span class="btn go">Go to 1xBet</span></div></a>'));
   });
 
   // Encart mobile après la 1re partie d'un article : <div data-inset></div>
