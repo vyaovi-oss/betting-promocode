@@ -75,3 +75,13 @@ body.has-bar{padding-bottom:76px}}
 .toast[hidden]{display:none}.toast p{margin:0 32px 12px 0;font-weight:700}
 .toast .x{position:absolute;top:4px;right:4px;width:44px;height:44px;border:0;background:none;font-size:22px;cursor:pointer;color:inherit}
 .inset .dark{background:var(--ink);color:var(--bg)}.ban em{font:400 14px/1.5 Text,sans-serif;letter-spacing:0}
+/* Articles */
+[data-inset=all] .inset{display:block;border:2px solid var(--ink);border-radius:6px;padding:18px;margin:28px 0}
+[data-inset=all] .inset b{font:800 24px Title,sans-serif;letter-spacing:.03em}
+[data-inset=all] .inset .btn{margin-top:10px;width:100%}
+.hero.art .w{display:block}.hero.art{padding:clamp(28px,4vw,48px) 0}.hero.art h1{max-width:20em;font-size:clamp(31px,4.4vw,48px)}
+.answer{background:var(--card);border-radius:6px;padding:20px 22px;margin:24px 0;font-size:18px}.answer p{margin:0}
+.answer strong:first-child{display:block;font:750 20px Title,sans-serif;margin-bottom:6px}
+.date{font-size:15px;color:var(--soft);margin:16px 0 0}
+.glist{list-style:none;padding:0;margin:0}.glist li{border-bottom:1px solid var(--line);padding:14px 0}.glist a{font-weight:700;font-size:18px}.glist span{display:block;color:var(--soft);font-size:16px}
+.tbl.cmp th,.tbl.cmp td{padding-right:16px}
