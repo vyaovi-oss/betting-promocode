@@ -33,7 +33,7 @@
 
   var PAGE = document.body.getAttribute('data-page') || location.pathname;
   function suivre(evenement, bookmaker, emplacement) {
-    window.dataLayer.push({ event: evenement, Bookmaker: bookmaker, Emplacement: emplacement, Page: PAGE });
+    (function () { window.dataLayer.push(arguments); })('event', evenement, { send_to: 'G-FWNY2P4MQJ', Bookmaker: bookmaker, Emplacement: emplacement, Page: PAGE });
   }
   function element(html) {
     var d = document.createElement('div');
